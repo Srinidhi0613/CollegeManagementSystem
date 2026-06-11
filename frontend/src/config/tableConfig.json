@@ -1,0 +1,29 @@
+{
+  "students": {
+
+    "title": "Students",
+
+    "columns": [
+
+      {
+        "key": "registration_number",
+        "label": "Reg No"
+      },
+
+      {
+        "key": "first_name",
+        "label": "First Name"
+      },
+
+      {
+        "key": "department",
+        "label": "Department"
+      },
+
+      {
+        "key": "year",
+        "label": "Year"
+      }
+    ]
+  }
+}
